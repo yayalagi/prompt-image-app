@@ -1,4 +1,3 @@
-cat > app.py <<'PY'
 import os, io, base64
 import streamlit as st
 from PIL import Image
@@ -64,4 +63,4 @@ if submit:
 
     with st.expander("Show prompt"):
         st.code(final_prompt)
-PY
+
